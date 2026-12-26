@@ -93,6 +93,7 @@ The code, by job:
 | `tests/e2e_radio.py`, `tests/e2e_ui.py`, `tests/e2e_controls.py`, `tests/e2e_solo.py` | end-to-end tests (below) |
 | `home/` | Home and accounts (`server.py`, port 7871; `auth.py`), the Home page (`home.html`), the Hermes dashboard and Jim gates (`hermes_gate.py`, 7880 and 7885), and the shared look, app switcher and Now Playing (the view, the one-song-at-a-time guard and the player Home and the Music Studio use: `shared/agentora.css`, `shared/agentora.js`) |
 | `tools/tailnet-relay.py` | serves the apps (7860, 7861, 7871, 7880, 7885, and the Image & Video Studio's 7870) on the Tailscale and home-network addresses, with HTTPS from the Tailscale certificate |
+| `tools/export_library.py` | copies finished songs (never private photo songs) to the music folder Jellyfin reads, tagged by station, for Music Assistant; run it again for new songs. Plan for more: [docs/music-assistant-spec.md](docs/music-assistant-spec.md) |
 | `systemd/` | user units for every service: `yue2-studio`, `agentora-stream`, `agentora-gpu`, `agentora-speech`, `agentora-home`, `hermes-gate`, `jim-gate`, `tailnet-relay`, `agentora-ollama-amd` |
 
 ## Hardware and software
